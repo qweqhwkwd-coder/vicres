@@ -21,8 +21,8 @@ window.VICRES_I18N = {
     cta_consult: "Request a consultation",
 
     hero_eyebrow: "Ancestors · relatives · family history",
-    hero_title: "Finding the people behind your family story",
-    hero_lead: "I trace ancestors, relatives from earlier generations and lost family branches through archival records — bringing the people behind your family history back into view.",
+    hero_title: "The day comes when you think about your family history more and more…",
+    hero_lead: "Let me assist you with finding more information about your ancestors from Ukrainian and Polish archives. I am an experienced professional genealogist who has indexed, photocopied and dealt with a hundred thousand archival documents during more than 15 years of working at different Ukrainian and Polish archives.",
 
     card_heading: "Researcher file",
     f_name: "Name",
@@ -32,7 +32,7 @@ window.VICRES_I18N = {
     f_exp: "Experience",
     v_exp: "15+ years in Ukrainian and Polish archives",
     f_projects: "Research record",
-    v_projects: "200+ family research projects",
+    v_projects: "500+ family research projects",
     f_langs: "Working languages",
     v_langs: "Ukrainian · Polish · English",
     f_ref: "Listed by",
@@ -40,7 +40,7 @@ window.VICRES_I18N = {
 
     stat_years_n: "15+",
     stat_years_l: "Years in the archives",
-    stat_projects_n: "200+",
+    stat_projects_n: "500+",
     stat_projects_l: "Research projects",
     stat_langs_n: "3",
     stat_langs_l: "Working languages",
@@ -114,8 +114,8 @@ window.VICRES_I18N = {
     cta_consult: "Замовити консультацію",
 
     hero_eyebrow: "Предки · родичі · історія родини",
-    hero_title: "Знаходжу людей, з яких складається історія вашої родини",
-    hero_lead: "В архівах я знаходжу предків, родичів минулих поколінь і втрачені гілки родини — відновлюю історії людей, з яких складається ваша сім’я.",
+    hero_title: "Настає день, коли ви все частіше думаєте про історію своєї родини…",
+    hero_lead: "Дозвольте допомогти вам знайти більше інформації про ваших предків в українських і польських архівах. Я професійна дослідниця-генеалог: за понад 15 років роботи в різних українських і польських архівах я індексувала, фотокопіювала та опрацювала сто тисяч архівних документів.",
 
     card_heading: "Картка дослідниці",
     f_name: "Ім’я",
@@ -125,7 +125,7 @@ window.VICRES_I18N = {
     f_exp: "Досвід",
     v_exp: "15+ років в українських і польських архівах",
     f_projects: "Реєстр справ",
-    v_projects: "200+ родинних досліджень",
+    v_projects: "500+ родинних досліджень",
     f_langs: "Робочі мови",
     v_langs: "українська · польська · англійська",
     f_ref: "У переліку",
@@ -133,7 +133,7 @@ window.VICRES_I18N = {
 
     stat_years_n: "15+",
     stat_years_l: "років в архівах",
-    stat_projects_n: "200+",
+    stat_projects_n: "500+",
     stat_projects_l: "проведених досліджень",
     stat_langs_n: "3",
     stat_langs_l: "робочі мови",
@@ -207,8 +207,8 @@ window.VICRES_I18N = {
     cta_consult: "Umów konsultację",
 
     hero_eyebrow: "Przodkowie · krewni · historia rodziny",
-    hero_title: "Odnajduję ludzi, którzy tworzą historię Twojej rodziny",
-    hero_lead: "W archiwach odnajduję przodków, krewnych z minionych pokoleń i utracone gałęzie rodzin — odtwarzam historie ludzi, którzy tworzą Twoją rodzinę.",
+    hero_title: "Przychodzi dzień, gdy coraz częściej myślisz o historii swojej rodziny…",
+    hero_lead: "Pozwól, że pomogę Ci znaleźć więcej informacji o Twoich przodkach w archiwach ukraińskich i polskich. Jestem doświadczoną zawodową genealożką: przez ponad 15 lat pracy w różnych archiwach ukraińskich i polskich zindeksowałam, sfotografowałam i opracowałam sto tysięcy dokumentów archiwalnych.",
 
     card_heading: "Karta badaczki",
     f_name: "Imię i nazwisko",
@@ -218,7 +218,7 @@ window.VICRES_I18N = {
     f_exp: "Doświadczenie",
     v_exp: "15+ lat w archiwach ukraińskich i polskich",
     f_projects: "Rejestr spraw",
-    v_projects: "200+ badań rodzinnych",
+    v_projects: "500+ badań rodzinnych",
     f_langs: "Języki pracy",
     v_langs: "ukraiński · polski · angielski",
     f_ref: "Na liście",
@@ -226,7 +226,7 @@ window.VICRES_I18N = {
 
     stat_years_n: "15+",
     stat_years_l: "lat w archiwach",
-    stat_projects_n: "200+",
+    stat_projects_n: "500+",
     stat_projects_l: "zrealizowanych badań",
     stat_langs_n: "3",
     stat_langs_l: "języki pracy",
@@ -300,8 +300,8 @@ window.VICRES_I18N = {
     cta_consult: "לבקש ייעוץ",
 
     hero_eyebrow: "אבות ואימהות · קרובי משפחה · סיפור משפחתי",
-    hero_title: "מאתרת את האנשים שמרכיבים את סיפור המשפחה שלכם",
-    hero_lead: "בארכיונים אני מאתרת אבות משפחה, קרובים מדורות קודמים וענפים משפחתיים שאבדו — ומשחזרת את סיפוריהם של האנשים שמהם מורכבת משפחתכם.",
+    hero_title: "מגיע יום שבו אתם חושבים יותר ויותר על ההיסטוריה של המשפחה שלכם…",
+    hero_lead: "הרשו לי לעזור לכם למצוא מידע נוסף על אבותיכם בארכיונים באוקראינה ובפולין. אני חוקרת גנאלוגיה מקצועית ומנוסה: במשך יותר מ־15 שנות עבודה בארכיונים שונים באוקראינה ובפולין ביצעתי מפתוח, צילמתי וטיפלתי במאה אלף מסמכים ארכיוניים.",
 
     card_heading: "כרטיס החוקרת",
     f_name: "שם",
@@ -311,7 +311,7 @@ window.VICRES_I18N = {
     f_exp: "ניסיון",
     v_exp: "15+ שנים בארכיונים אוקראיניים ופולניים",
     f_projects: "מרשם תיקים",
-    v_projects: "200+ מחקרים משפחתיים",
+    v_projects: "500+ מחקרים משפחתיים",
     f_langs: "שפות עבודה",
     v_langs: "אוקראינית · פולנית · אנגלית",
     f_ref: "מופיעה ברשימת",
@@ -319,7 +319,7 @@ window.VICRES_I18N = {
 
     stat_years_n: "15+",
     stat_years_l: "שנים בארכיונים",
-    stat_projects_n: "200+",
+    stat_projects_n: "500+",
     stat_projects_l: "מחקרים שבוצעו",
     stat_langs_n: "3",
     stat_langs_l: "שפות עבודה",
