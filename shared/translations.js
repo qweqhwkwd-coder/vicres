@@ -21,8 +21,8 @@ window.VICRES_I18N = {
     cta_consult: "Request a consultation",
 
     hero_eyebrow: "Ancestors · relatives · family history",
-    hero_title: "The day comes when you think about your family history more and more…",
-    hero_lead: "Let me assist you with finding more information about your ancestors from Ukrainian and Polish archives. I am an experienced professional genealogist who has indexed, photocopied and dealt with a hundred thousand archival documents during more than 15 years of working at different Ukrainian and Polish archives.",
+    hero_title: "One name is enough to begin.",
+    hero_lead: "Let me assist you with finding the information about your ancestors at the Ukrainian and Polish archives.",
 
     card_heading: "Researcher file",
     f_name: "Name",
@@ -114,8 +114,8 @@ window.VICRES_I18N = {
     cta_consult: "Замовити консультацію",
 
     hero_eyebrow: "Предки · родичі · історія родини",
-    hero_title: "Настає день, коли ви все частіше думаєте про історію своєї родини…",
-    hero_lead: "Дозвольте допомогти вам знайти більше інформації про ваших предків в українських і польських архівах. Я професійна дослідниця-генеалог: за понад 15 років роботи в різних українських і польських архівах я індексувала, фотокопіювала та опрацювала сто тисяч архівних документів.",
+    hero_title: "Достатньо одного імені, щоб почати.",
+    hero_lead: "Дозвольте допомогти вам знайти інформацію про ваших предків в українських і польських архівах.",
 
     card_heading: "Картка дослідниці",
     f_name: "Ім’я",
@@ -207,8 +207,8 @@ window.VICRES_I18N = {
     cta_consult: "Umów konsultację",
 
     hero_eyebrow: "Przodkowie · krewni · historia rodziny",
-    hero_title: "Przychodzi dzień, gdy coraz częściej myślisz o historii swojej rodziny…",
-    hero_lead: "Pozwól, że pomogę Ci znaleźć więcej informacji o Twoich przodkach w archiwach ukraińskich i polskich. Jestem doświadczoną zawodową genealożką: przez ponad 15 lat pracy w różnych archiwach ukraińskich i polskich zindeksowałam, sfotografowałam i opracowałam sto tysięcy dokumentów archiwalnych.",
+    hero_title: "Wystarczy jedno imię, by zacząć.",
+    hero_lead: "Pozwól, że pomogę Ci znaleźć informacje o Twoich przodkach w archiwach ukraińskich i polskich.",
 
     card_heading: "Karta badaczki",
     f_name: "Imię i nazwisko",
@@ -300,8 +300,8 @@ window.VICRES_I18N = {
     cta_consult: "לבקש ייעוץ",
 
     hero_eyebrow: "אבות ואימהות · קרובי משפחה · סיפור משפחתי",
-    hero_title: "מגיע יום שבו אתם חושבים יותר ויותר על ההיסטוריה של המשפחה שלכם…",
-    hero_lead: "הרשו לי לעזור לכם למצוא מידע נוסף על אבותיכם בארכיונים באוקראינה ובפולין. אני חוקרת גנאלוגיה מקצועית ומנוסה: במשך יותר מ־15 שנות עבודה בארכיונים שונים באוקראינה ובפולין ביצעתי מפתוח, צילמתי וטיפלתי במאה אלף מסמכים ארכיוניים.",
+    hero_title: "שם אחד מספיק כדי להתחיל.",
+    hero_lead: "הרשו לי לעזור לכם למצוא מידע על אבותיכם בארכיונים באוקראינה ובפולין.",
 
     card_heading: "כרטיס החוקרת",
     f_name: "שם",
