@@ -138,7 +138,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Send a request",
 
     hero_title: "I help you find your family in the archives of Ukraine and Europe",
-    hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. I specialise in Volhynia and read Polish, Russian and Hebrew-script records.",
+    hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. I specialise in Volhynia.",
     hero_archive: "Search the archive",
     cred_years: "15 years of work in the archives",
     cred_clients: "Thousands of clients around the world",
@@ -188,7 +188,6 @@ export const ui: Record<Locale, Dict> = {
     facts: [
       { t: "Specialisation", d: "Jewish families of Volhynia" },
       { t: "Archives", d: "Ukraine and Europe" },
-      { t: "I read records in", d: "Polish, Russian, Hebrew script" },
       { t: "Reports in", d: "English, Ukrainian, Polish" },
       { t: "Clients", d: "Thousands, around the world" },
       { t: "Education", d: "University of Warsaw" },
@@ -271,7 +270,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Залишити заявку",
 
     hero_title: "Допоможу знайти вашу родину в архівах України та Європи",
-    hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Спеціалізуюсь на Волині, читаю польські, російські та єврейські записи.",
+    hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Спеціалізуюсь на Волині.",
     hero_archive: "Пошук в архіві",
     cred_years: "15 років роботи в архівах",
     cred_clients: "Тисячі клієнтів по всьому світу",
@@ -321,7 +320,6 @@ export const ui: Record<Locale, Dict> = {
     facts: [
       { t: "Спеціалізація", d: "Єврейські родини Волині" },
       { t: "Архіви", d: "Україна та Європа" },
-      { t: "Читаю записи", d: "польською, російською, єврейськими мовами" },
       { t: "Пишу звіти", d: "англійською, українською, польською" },
       { t: "Клієнти", d: "Тисячі, по всьому світу" },
       { t: "Освіта", d: "Варшавський університет" },
@@ -404,7 +402,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Wyślij zgłoszenie",
 
     hero_title: "Pomogę odnaleźć Twoją rodzinę w archiwach Ukrainy i Europy",
-    hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Specjalizuję się w Wołyniu, czytam zapisy polskie, rosyjskie i hebrajskie.",
+    hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Specjalizuję się w Wołyniu.",
     hero_archive: "Szukaj w archiwum",
     cred_years: "15 lat pracy w archiwach",
     cred_clients: "Tysiące klientów na całym świecie",
@@ -454,7 +452,6 @@ export const ui: Record<Locale, Dict> = {
     facts: [
       { t: "Specjalizacja", d: "Żydowskie rodziny Wołynia" },
       { t: "Archiwa", d: "Ukraina i Europa" },
-      { t: "Czytam zapisy", d: "polskie, rosyjskie, hebrajskie" },
       { t: "Raporty po", d: "angielsku, ukraińsku, polsku" },
       { t: "Klienci", d: "Tysiące, na całym świecie" },
       { t: "Wykształcenie", d: "Uniwersytet Warszawski" },
@@ -537,7 +534,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "שליחת פנייה",
 
     hero_title: "אעזור לכם למצוא את המשפחה שלכם בארכיונים של אוקראינה ואירופה",
-    hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. מתמחה בווהלין וקוראת רשומות בפולנית, ברוסית ובכתב עברי.",
+    hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. אני מתמחה בווהלין.",
     hero_archive: "חיפוש בארכיון",
     cred_years: "15 שנות עבודה בארכיונים",
     cred_clients: "אלפי לקוחות ברחבי העולם",
@@ -587,7 +584,6 @@ export const ui: Record<Locale, Dict> = {
     facts: [
       { t: "התמחות", d: "משפחות יהודיות מווהלין" },
       { t: "ארכיונים", d: "אוקראינה ואירופה" },
-      { t: "קוראת רשומות ב", d: "פולנית, רוסית, כתב עברי" },
       { t: "דוחות ב", d: "אנגלית, אוקראינית, פולנית" },
       { t: "לקוחות", d: "אלפים, ברחבי העולם" },
       { t: "השכלה", d: "אוניברסיטת ורשה" },
