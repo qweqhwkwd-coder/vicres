@@ -124,7 +124,7 @@ type Dict = {
 export const ui: Record<Locale, Dict> = {
   en: {
     meta_title: "Victoria Chymshyt — Jewish genealogy research in Ukraine and Europe",
-    meta_desc: "Independent Jewish genealogy researcher. I find ancestors and relatives in the archives of Ukraine and Europe, specialising in Volhynia. 15 years of experience.",
+    meta_desc: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. Archives of Ukraine and Europe, specialising in Volhynia.",
     skip: "Skip to content",
     brand_role: "Jewish genealogy researcher",
     nav_prices: "Services & prices",
@@ -138,7 +138,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Send a request",
 
     hero_title: "I help you find your family in the archives of Ukraine and Europe",
-    hero_lead: "I search for Jewish ancestors and for relatives scattered by the Second World War. I specialise in Volhynia and read Polish, Russian and Hebrew-script records.",
+    hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. I specialise in Volhynia and read Polish, Russian and Hebrew-script records.",
     hero_archive: "Search the archive",
     cred_years: "15 years of work in the archives",
     cred_clients: "Thousands of clients around the world",
@@ -257,7 +257,7 @@ export const ui: Record<Locale, Dict> = {
 
   uk: {
     meta_title: "Вікторія Чимшит — єврейська генеалогія, архіви України та Європи",
-    meta_desc: "Незалежна дослідниця єврейської генеалогії. Шукаю предків і родичів в архівах України та Європи, спеціалізуюсь на Волині. 15 років досвіду.",
+    meta_desc: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Архіви України та Європи, спеціалізація — Волинь.",
     skip: "Перейти до змісту",
     brand_role: "Дослідниця єврейської генеалогії",
     nav_prices: "Послуги й ціни",
@@ -271,7 +271,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Залишити заявку",
 
     hero_title: "Допоможу знайти вашу родину в архівах України та Європи",
-    hero_lead: "Шукаю єврейських предків і родичів, яких розкидала Друга світова війна. Спеціалізуюсь на Волині, читаю польські, російські та єврейські записи.",
+    hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Спеціалізуюсь на Волині, читаю польські, російські та єврейські записи.",
     hero_archive: "Пошук в архіві",
     cred_years: "15 років роботи в архівах",
     cred_clients: "Тисячі клієнтів по всьому світу",
@@ -390,7 +390,7 @@ export const ui: Record<Locale, Dict> = {
 
   pl: {
     meta_title: "Victoria Chymshyt — genealogia żydowska w archiwach Ukrainy i Europy",
-    meta_desc: "Niezależna badaczka genealogii żydowskiej. Odnajduję przodków i krewnych w archiwach Ukrainy i Europy, specjalizuję się w Wołyniu. 15 lat doświadczenia.",
+    meta_desc: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Archiwa Ukrainy i Europy, specjalizacja — Wołyń.",
     skip: "Przejdź do treści",
     brand_role: "Badaczka genealogii żydowskiej",
     nav_prices: "Usługi i ceny",
@@ -404,7 +404,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "Wyślij zgłoszenie",
 
     hero_title: "Pomogę odnaleźć Twoją rodzinę w archiwach Ukrainy i Europy",
-    hero_lead: "Szukam żydowskich przodków i krewnych rozproszonych przez II wojnę światową. Specjalizuję się w Wołyniu, czytam zapisy polskie, rosyjskie i hebrajskie.",
+    hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Specjalizuję się w Wołyniu, czytam zapisy polskie, rosyjskie i hebrajskie.",
     hero_archive: "Szukaj w archiwum",
     cred_years: "15 lat pracy w archiwach",
     cred_clients: "Tysiące klientów na całym świecie",
@@ -523,7 +523,7 @@ export const ui: Record<Locale, Dict> = {
 
   he: {
     meta_title: "ויקטוריה צ׳ימשית — מחקר גנאלוגי יהודי בארכיונים של אוקראינה ואירופה",
-    meta_desc: "חוקרת עצמאית של גנאלוגיה יהודית. מאתרת אבות ובני משפחה בארכיונים של אוקראינה ואירופה, בהתמחות בווהלין. 15 שנות ניסיון.",
+    meta_desc: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. ארכיונים באוקראינה ובאירופה, בהתמחות בווהלין.",
     skip: "דלג לתוכן",
     brand_role: "חוקרת גנאלוגיה יהודית",
     nav_prices: "שירותים ומחירים",
@@ -537,7 +537,7 @@ export const ui: Record<Locale, Dict> = {
     cta: "שליחת פנייה",
 
     hero_title: "אעזור לכם למצוא את המשפחה שלכם בארכיונים של אוקראינה ואירופה",
-    hero_lead: "אני מחפשת אבות יהודים ובני משפחה שהתפזרו בעקבות מלחמת העולם השנייה. מתמחה בווהלין וקוראת רשומות בפולנית, ברוסית ובכתב עברי.",
+    hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. מתמחה בווהלין וקוראת רשומות בפולנית, ברוסית ובכתב עברי.",
     hero_archive: "חיפוש בארכיון",
     cred_years: "15 שנות עבודה בארכיונים",
     cred_clients: "אלפי לקוחות ברחבי העולם",
