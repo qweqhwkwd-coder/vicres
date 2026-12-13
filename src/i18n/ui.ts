@@ -137,7 +137,7 @@ export const ui: Record<Locale, Dict> = {
     menu: "Menu",
     cta: "Send a request",
 
-    hero_title: "Family history in archival documents",
+    hero_title: "Jewish family history in archival documents",
     hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents in Ukraine and Europe.",
     hero_archive: "Search the archive",
     cred_years: "15 years of work in the archives",
@@ -269,7 +269,7 @@ export const ui: Record<Locale, Dict> = {
     menu: "Меню",
     cta: "Залишити заявку",
 
-    hero_title: "Сімейна історія в архівних документах",
+    hero_title: "Історія єврейських родин в архівних документах",
     hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів України та Європи.",
     hero_archive: "Пошук в архіві",
     cred_years: "15 років роботи в архівах",
@@ -401,7 +401,7 @@ export const ui: Record<Locale, Dict> = {
     menu: "Menu",
     cta: "Wyślij zgłoszenie",
 
-    hero_title: "Historia rodziny w dokumentach archiwalnych",
+    hero_title: "Historia żydowskich rodzin w dokumentach archiwalnych",
     hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych z Ukrainy i Europy.",
     hero_archive: "Szukaj w archiwum",
     cred_years: "15 lat pracy w archiwach",
@@ -533,7 +533,7 @@ export const ui: Record<Locale, Dict> = {
     menu: "תפריט",
     cta: "שליחת פנייה",
 
-    hero_title: "היסטוריה משפחתית במסמכי ארכיון",
+    hero_title: "תולדות משפחות יהודיות במסמכי ארכיון",
     hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו באוקראינה ובאירופה.",
     hero_archive: "חיפוש בארכיון",
     cred_years: "15 שנות עבודה בארכיונים",
