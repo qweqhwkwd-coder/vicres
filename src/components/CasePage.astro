@@ -1,0 +1,92 @@
+---
+import Base from "../layouts/Base.astro";
+import { ui, path, type Locale } from "../i18n/ui";
+import { isPlaceholder, recordCount, scanUrl, type ArchiveCase } from "../data/archive";
+import { colName, sectionName } from "../i18n/archive-terms";
+
+interface Props { lang: Locale; c: ArchiveCase }
+const { lang, c } = Astro.props;
+const t = ui[lang];
+const page = `archive/${c.slug}/`;
+const searchText = (cells: string[]) => cells.join(" ").toLowerCase();
+---
+<Base lang={lang} title={c.title[lang]} description={c.summary[lang]} page={page} current="archive">
+  <div class="wrap">
+    <header class="page-head case-head">
+      <a class="back" href={path(lang, "archive/")}>{t.ar_back}</a>
+      <h1>{c.title[lang]}</h1>
+      <p>{c.summary[lang]}</p>
+      <p class="case-meta">{recordCount(c)} {t.ar_records}, {c.scans.length} {t.ar_scans}{c.archiveRef && <>. {t.ar_ref}: {c.archiveRef}</>}</p>
+    </header>
+
+    <div class="page-body">
+      <form class="search" role="search" data-case-search>
+        <label class="visually-hidden" for="cq">{t.ar_search}</label>
+        <input id="cq" name="q" type="search" placeholder={t.ar_search_ph} autocomplete="off">
+      </form>
+      <p class="count" data-count data-found={t.ar_found}></p>
+
+      <nav class="sections" aria-label={t.ar_sections}>
+        {c.tables.map((tb, i) => <a href={`#t${i + 1}`}>{sectionName(tb.name, lang)}</a>)}
+        <a href="#scans">{t.ar_scan} ({c.scans.length})</a>
+      </nav>
+
+      {c.tables.map((tb, i) => (
+        <section class="case-table" id={`t${i + 1}`} data-section>
+          <h2>{sectionName(tb.name, lang)}</h2>
+          <div class="register">
+            <table>
+              <thead><tr>{tb.columns.map((h) => <th scope="col">{colName(h, lang)}</th>)}<th scope="col">{t.ar_scan}</th></tr></thead>
+              <tbody>
+                {tb.rows.map((r, j) => (
+                  <tr id={`r${i + 1}-${j + 1}`} data-search={searchText(r.c)} class={isPlaceholder(r) ? "ph" : undefined}>
+                    {r.c.map((v) => <td>{v}</td>)}
+                    <td>{r.s ? <a href={scanUrl(c, r.s)} data-scan={r.s}>{r.s}</a> : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))}
+
+      <div class="aside-cta case-none" data-none hidden>
+        <p><b>{t.ar_cta_t}</b>{t.ar_none}</p>
+        <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+      </div>
+
+      <p class="note">{t.ar_note}</p>
+
+      <section id="scans" class="scans-block">
+        <h2>{t.ar_scan} ({c.scans.length})</h2>
+        <ul class="scan-grid" data-scans>
+          {c.scans.map((s) => (
+            <li>
+              <a href={scanUrl(c, s.n)} data-scan={s.n}>
+                <img src={scanUrl(c, s.n, "thumb")} alt={`${t.ar_scan} ${s.n}`} loading="lazy" width="420" height={Math.round(420 * s.h / s.w)}>
+                <span>{s.n}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div class="aside-cta">
+        <p><b>{t.ar_cta_t}</b>{t.ar_cta_d}</p>
+        <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="viewer" data-viewer aria-label={t.ar_scan}
+    data-urls={JSON.stringify(c.scans.map((s) => scanUrl(c, s.n)))}>
+    <div class="viewer-bar">
+      <span data-viewer-cap></span>
+      <a data-viewer-open target="_blank" rel="noopener">{t.ar_open}</a>
+      <button type="button" class="btn quiet" data-viewer-prev>{t.ar_prev}</button>
+      <button type="button" class="btn quiet" data-viewer-next>{t.ar_next}</button>
+      <button type="button" class="btn" data-viewer-close>{t.ar_close}</button>
+    </div>
+    <img data-viewer-img alt="">
+  </dialog>
+</Base>

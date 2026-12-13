@@ -1,16 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import { ui, path, type Locale } from "../i18n/ui";
-import { archive } from "../data/archive";
+import { cases, recordCount, scanUrl } from "../data/archive";
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 const t = ui[lang];
-const rows = archive;
-
-// Everything a visitor might type for this row, lower-cased, for the search box.
-const searchText = (r: (typeof rows)[number]) =>
-  [r.surname, r.given, r.latin, r.place, r.parents, ...(r.alt ?? [])].filter(Boolean).join(" ").toLowerCase();
 ---
 <Base lang={lang} title={t.archive_title} description={t.archive_lead} page="archive/" current="archive">
   <div class="wrap">
@@ -19,7 +14,7 @@ const searchText = (r: (typeof rows)[number]) =>
       <p>{t.archive_lead}</p>
     </header>
     <div class="page-body">
-      {rows.length === 0 ? (
+      {cases.length === 0 ? (
         <div class="empty-note">
           <b>{t.archive_empty_t}</b>
           <p>{t.archive_empty_d}</p>
@@ -27,29 +22,37 @@ const searchText = (r: (typeof rows)[number]) =>
         </div>
       ) : (
         <>
-          <form class="search" role="search" data-archive-search>
+          <form class="search" role="search" data-global-search
+            data-index="/archive/search.json" data-lang={lang} data-base={path(lang, "archive/")}
+            data-found={t.ar_found}>
             <label class="visually-hidden" for="aq">{t.archive_search}</label>
-            <input id="aq" name="q" type="search" placeholder={t.archive_search}>
+            <input id="aq" name="q" type="search" placeholder={t.ar_search_ph} autocomplete="off">
+            <button class="btn" type="submit">{t.archive_search_btn}</button>
           </form>
-          <p class="count" data-count></p>
-          <div class="register">
-            <table>
-              <tbody data-rows>
-                {rows.map((r) => (
-                  <tr data-search={searchText(r)}>
-                    <td class="name">{r.surname} {r.given}{r.latin && <small>{r.latin}</small>}</td>
-                    <td>{r.parents ?? "—"}</td>
-                    <td class="num">{r.born ?? "—"}</td>
-                    <td>{r.place ?? "—"}</td>
-                    <td>{r.source}{r.ref && ` · ${r.ref}`}{r.scan && <> · <a href={r.scan}>scan</a></>}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div class="hits" data-hits hidden>
+            <p class="count" data-count></p>
+            <ol class="hit-list" data-hit-list></ol>
+            <div class="aside-cta hit-none" data-none hidden>
+              <p><b>{t.ar_cta_t}</b>{t.ar_none}</p>
+              <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+            </div>
           </div>
-          <div class="empty" data-empty>
-            <p>{t.archive_empty_d}</p>
-          </div>
+
+          <h2 class="cases-title">{t.ar_list_t}</h2>
+          <ul class="cases">
+            {cases.map((c) => (
+              <li>
+                <a class="case-card" href={path(lang, `archive/${c.slug}/`)}>
+                  <img src={scanUrl(c, 1, "thumb")} alt="" loading="lazy" width="420" height="315">
+                  <span class="case-body">
+                    <b>{c.title[lang]}</b>
+                    <span class="case-meta">{recordCount(c)} {t.ar_records}, {c.scans.length} {t.ar_scans}</span>
+                    <span class="case-sum">{c.summary[lang]}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </>
       )}
     </div>

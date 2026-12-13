@@ -5,7 +5,7 @@ import Check from "./Check.astro";
 import RequestForm from "./RequestForm.astro";
 import PostList from "./PostList.astro";
 import { ui, path, type Locale } from "../i18n/ui";
-import { archive } from "../data/archive";
+import { cases } from "../data/archive";
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
@@ -14,7 +14,7 @@ const t = ui[lang];
 const posts = (await getCollection("blog", (p) => p.data.lang === lang && !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
-const hasArchive = archive.length > 0;
+const hasArchive = cases.length > 0;
 
 const plans = [
   { t: t.plan1_t, price: t.plan1_price, per: t.plan1_per, items: t.plan1_items, cta: t.plan1_cta, featured: false },

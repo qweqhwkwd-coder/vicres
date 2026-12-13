@@ -1,9 +1,10 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { locales, path } from "../i18n/ui";
+import { cases } from "../data/archive";
 
 export const GET: APIRoute = async ({ site }) => {
-  const pages = ["", "blog/", "archive/"];
+  const pages = ["", "blog/", "archive/", ...cases.map((c) => `archive/${c.slug}/`)];
   const urls: string[] = [];
   for (const l of locales) for (const p of pages) urls.push(new URL(path(l, p), site).href);
   const posts = await getCollection("blog", (p) => !p.data.draft);

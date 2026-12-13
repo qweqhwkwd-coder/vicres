@@ -113,6 +113,24 @@ type Dict = {
   f_fail: string;
   f_check: string;
 
+  ar_back: string;
+  ar_scans: string;
+  ar_records: string;
+  ar_sections: string;
+  ar_search: string;
+  ar_search_ph: string;
+  ar_found: string;
+  ar_none: string;
+  ar_scan: string;
+  ar_open: string;
+  ar_prev: string;
+  ar_next: string;
+  ar_close: string;
+  ar_cta_t: string;
+  ar_cta_d: string;
+  ar_note: string;
+  ar_list_t: string;
+  ar_ref: string;
   foot_rights: string;
   foot_prices: string;
   foot_request: string;
@@ -205,7 +223,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Tell me what you know. The first conversation is free.",
 
     archive_title: "Archive",
-    archive_lead: "Digitised documents, tables and lists of people that I have deciphered. Search takes different spellings of surnames into account.",
+    archive_lead: "Digitised documents, tables and lists of people that I have deciphered.",
     archive_empty_t: "The archive is being prepared",
     archive_empty_d: "I am digitising documents and lists of people right now. If you are looking for a specific person or town, write to me — I may already have the record.",
     archive_search: "Surname or town",
@@ -246,6 +264,24 @@ export const ui: Record<Locale, Dict> = {
     f_fail: "The request could not be sent. Please try again or write to",
     f_check: "Please check the highlighted fields.",
 
+    ar_back: "All cases",
+    ar_scans: "scans",
+    ar_records: "records",
+    ar_sections: "Sections",
+    ar_search: "Search this case",
+    ar_search_ph: "Name, surname or parents",
+    ar_found: "Found",
+    ar_none: "Nothing found in this case. Try another spelling — or ask me to search other records.",
+    ar_scan: "Scan",
+    ar_open: "Open full size",
+    ar_prev: "Previous",
+    ar_next: "Next",
+    ar_close: "Close",
+    ar_cta_t: "Didn’t find your family?",
+    ar_cta_d: "This is only a small part of the records I work with. I will search other books and archives for you.",
+    ar_note: "The index was compiled from photographs of the pages. Names are spelled as in the document; reading errors are possible — check the scan.",
+    ar_list_t: "Archive cases",
+    ar_ref: "Archival reference",
     foot_rights: "All rights reserved.",
     foot_prices: "Prices",
     foot_request: "Request",
@@ -337,7 +373,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Напишіть, що знаєте. Перша розмова безкоштовна.",
 
     archive_title: "Архів",
-    archive_lead: "Оцифровані документи, таблиці й списки людей, які я розшифрувала. Пошук враховує різне написання прізвищ.",
+    archive_lead: "Оцифровані документи, таблиці й списки людей, які я розшифрувала.",
     archive_empty_t: "Архів готується",
     archive_empty_d: "Зараз я оцифровую документи і списки людей. Якщо шукаєте конкретну людину чи місто, напишіть мені — можливо, запис у мене вже є.",
     archive_search: "Прізвище або місто",
@@ -378,6 +414,24 @@ export const ui: Record<Locale, Dict> = {
     f_fail: "Не вдалося надіслати заявку. Спробуйте ще раз або напишіть на",
     f_check: "Перевірте виділені поля.",
 
+    ar_back: "Усі справи",
+    ar_scans: "сканів",
+    ar_records: "записів",
+    ar_sections: "Розділи",
+    ar_search: "Пошук у цій справі",
+    ar_search_ph: "Ім’я, прізвище або батьки",
+    ar_found: "Знайдено",
+    ar_none: "У цій справі нічого не знайдено. Спробуйте інше написання — або попросіть мене пошукати в інших записах.",
+    ar_scan: "Скан",
+    ar_open: "Відкрити в повному розмірі",
+    ar_prev: "Попередній",
+    ar_next: "Наступний",
+    ar_close: "Закрити",
+    ar_cta_t: "Не знайшли свою родину?",
+    ar_cta_d: "Тут лише мала частина записів, з якими я працюю. Я пошукаю для вас в інших книгах та архівах.",
+    ar_note: "Індекс складено за фото сторінок. Імена записано так, як у документі; можливі помилки прочитання — звіряйтеся зі сканом.",
+    ar_list_t: "Архівні справи",
+    ar_ref: "Архівний шифр",
     foot_rights: "Усі права захищено.",
     foot_prices: "Ціни",
     foot_request: "Заявка",
@@ -469,7 +523,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Napisz, co wiesz. Pierwsza rozmowa jest bezpłatna.",
 
     archive_title: "Archiwum",
-    archive_lead: "Zdigitalizowane dokumenty, tabele i listy osób, które odczytałam. Wyszukiwanie uwzględnia różne zapisy nazwisk.",
+    archive_lead: "Zdigitalizowane dokumenty, tabele i listy osób, które odczytałam.",
     archive_empty_t: "Archiwum jest w przygotowaniu",
     archive_empty_d: "Właśnie digitalizuję dokumenty i listy osób. Jeśli szukasz konkretnej osoby lub miejscowości, napisz do mnie — być może mam już ten zapis.",
     archive_search: "Nazwisko lub miejscowość",
@@ -510,6 +564,24 @@ export const ui: Record<Locale, Dict> = {
     f_fail: "Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub napisz na",
     f_check: "Sprawdź zaznaczone pola.",
 
+    ar_back: "Wszystkie sprawy",
+    ar_scans: "skanów",
+    ar_records: "wpisów",
+    ar_sections: "Sekcje",
+    ar_search: "Szukaj w tej sprawie",
+    ar_search_ph: "Imię, nazwisko lub rodzice",
+    ar_found: "Znaleziono",
+    ar_none: "W tej sprawie nic nie znaleziono. Spróbuj innej pisowni — albo poproś mnie o poszukiwania w innych zapisach.",
+    ar_scan: "Skan",
+    ar_open: "Otwórz w pełnym rozmiarze",
+    ar_prev: "Poprzedni",
+    ar_next: "Następny",
+    ar_close: "Zamknij",
+    ar_cta_t: "Nie znalazłeś swojej rodziny?",
+    ar_cta_d: "To tylko niewielka część zapisów, z którymi pracuję. Poszukam dla Ciebie w innych księgach i archiwach.",
+    ar_note: "Indeks sporządzono na podstawie zdjęć stron. Imiona zapisano tak jak w dokumencie; możliwe są błędy odczytu — sprawdź skan.",
+    ar_list_t: "Sprawy archiwalne",
+    ar_ref: "Sygnatura archiwalna",
     foot_rights: "Wszelkie prawa zastrzeżone.",
     foot_prices: "Ceny",
     foot_request: "Zgłoszenie",
@@ -601,7 +673,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "כתבו לי מה ידוע לכם. השיחה הראשונה ללא תשלום.",
 
     archive_title: "ארכיון",
-    archive_lead: "מסמכים סרוקים, טבלאות ורשימות שמות שפענחתי. החיפוש מתחשב באיותים שונים של שמות משפחה.",
+    archive_lead: "מסמכים סרוקים, טבלאות ורשימות שמות שפענחתי.",
     archive_empty_t: "הארכיון בהכנה",
     archive_empty_d: "אני סורקת עכשיו מסמכים ורשימות שמות. אם אתם מחפשים אדם או עיירה מסוימים, כתבו לי — ייתכן שהרשומה כבר אצלי.",
     archive_search: "שם משפחה או עיירה",
@@ -642,6 +714,24 @@ export const ui: Record<Locale, Dict> = {
     f_fail: "לא הצלחנו לשלוח את הפנייה. נסו שוב או כתבו אל",
     f_check: "נא לבדוק את השדות המסומנים.",
 
+    ar_back: "כל התיקים",
+    ar_scans: "סריקות",
+    ar_records: "רשומות",
+    ar_sections: "חלקים",
+    ar_search: "חיפוש בתיק הזה",
+    ar_search_ph: "שם פרטי, שם משפחה או הורים",
+    ar_found: "נמצאו",
+    ar_none: "לא נמצא דבר בתיק הזה. נסו איות אחר — או בקשו ממני לחפש ברשומות אחרות.",
+    ar_scan: "סריקה",
+    ar_open: "פתיחה בגודל מלא",
+    ar_prev: "הקודם",
+    ar_next: "הבא",
+    ar_close: "סגירה",
+    ar_cta_t: "לא מצאתם את המשפחה שלכם?",
+    ar_cta_d: "זה רק חלק קטן מהרשומות שאני עובדת איתן. אחפש עבורכם בספרים ובארכיונים נוספים.",
+    ar_note: "האינדקס נערך לפי צילומי הדפים. השמות נכתבו כמו במסמך; ייתכנו טעויות קריאה — בדקו מול הסריקה.",
+    ar_list_t: "תיקי ארכיון",
+    ar_ref: "סימול ארכיוני",
     foot_rights: "כל הזכויות שמורות.",
     foot_prices: "מחירים",
     foot_request: "פנייה",
