@@ -123,7 +123,7 @@ type Dict = {
 
 export const ui: Record<Locale, Dict> = {
   en: {
-    meta_title: "Victoria Chymshyt — family history in the archives of Ukraine and Poland",
+    meta_title: "Victoria Chymshyt — Jewish genealogy research in Ukraine and Europe",
     meta_desc: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. Archives of Ukraine and Europe, specialising in Volhynia.",
     skip: "Skip to content",
     brand_role: "Jewish genealogy researcher",
@@ -137,8 +137,8 @@ export const ui: Record<Locale, Dict> = {
     menu: "Menu",
     cta: "Send a request",
 
-    hero_title: "Family history in the archival documents of Ukraine and Poland",
-    hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents.",
+    hero_title: "Family history in archival documents",
+    hero_lead: "I research the history of Jewish families and help rebuild family trees from surviving archival documents in Ukraine and Europe.",
     hero_archive: "Search the archive",
     cred_years: "15 years of work in the archives",
     cred_clients: "Thousands of clients around the world",
@@ -255,7 +255,7 @@ export const ui: Record<Locale, Dict> = {
   },
 
   uk: {
-    meta_title: "Вікторія Чимшит — сімейна історія в архівах України та Польщі",
+    meta_title: "Вікторія Чимшит — єврейська генеалогія, архіви України та Європи",
     meta_desc: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Архіви України та Європи, спеціалізація — Волинь.",
     skip: "Перейти до змісту",
     brand_role: "Дослідниця єврейської генеалогії",
@@ -269,8 +269,8 @@ export const ui: Record<Locale, Dict> = {
     menu: "Меню",
     cta: "Залишити заявку",
 
-    hero_title: "Сімейна історія в архівних документах України та Польщі",
-    hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів.",
+    hero_title: "Сімейна історія в архівних документах",
+    hero_lead: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів України та Європи.",
     hero_archive: "Пошук в архіві",
     cred_years: "15 років роботи в архівах",
     cred_clients: "Тисячі клієнтів по всьому світу",
@@ -387,7 +387,7 @@ export const ui: Record<Locale, Dict> = {
   },
 
   pl: {
-    meta_title: "Victoria Chymshyt — historia rodziny w archiwach Ukrainy i Polski",
+    meta_title: "Victoria Chymshyt — genealogia żydowska w archiwach Ukrainy i Europy",
     meta_desc: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Archiwa Ukrainy i Europy, specjalizacja — Wołyń.",
     skip: "Przejdź do treści",
     brand_role: "Badaczka genealogii żydowskiej",
@@ -401,8 +401,8 @@ export const ui: Record<Locale, Dict> = {
     menu: "Menu",
     cta: "Wyślij zgłoszenie",
 
-    hero_title: "Historia rodziny w dokumentach archiwalnych Ukrainy i Polski",
-    hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych.",
+    hero_title: "Historia rodziny w dokumentach archiwalnych",
+    hero_lead: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych z Ukrainy i Europy.",
     hero_archive: "Szukaj w archiwum",
     cred_years: "15 lat pracy w archiwach",
     cred_clients: "Tysiące klientów na całym świecie",
@@ -519,7 +519,7 @@ export const ui: Record<Locale, Dict> = {
   },
 
   he: {
-    meta_title: "ויקטוריה צ׳ימשית — היסטוריה משפחתית בארכיונים של אוקראינה ופולין",
+    meta_title: "ויקטוריה צ׳ימשית — מחקר גנאלוגי יהודי בארכיונים של אוקראינה ואירופה",
     meta_desc: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. ארכיונים באוקראינה ובאירופה, בהתמחות בווהלין.",
     skip: "דלג לתוכן",
     brand_role: "חוקרת גנאלוגיה יהודית",
@@ -533,8 +533,8 @@ export const ui: Record<Locale, Dict> = {
     menu: "תפריט",
     cta: "שליחת פנייה",
 
-    hero_title: "היסטוריה משפחתית במסמכי הארכיון של אוקראינה ופולין",
-    hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו.",
+    hero_title: "היסטוריה משפחתית במסמכי ארכיון",
+    hero_lead: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו באוקראינה ובאירופה.",
     hero_archive: "חיפוש בארכיון",
     cred_years: "15 שנות עבודה בארכיונים",
     cred_clients: "אלפי לקוחות ברחבי העולם",
