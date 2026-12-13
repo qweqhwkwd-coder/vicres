@@ -1,0 +1,10 @@
+---
+import ArchivePage from "../../../components/ArchivePage.astro";
+import type { Locale } from "../../../i18n/ui";
+
+export function getStaticPaths() {
+  return ["uk", "pl", "he"].map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Locale;
+---
+<ArchivePage lang={lang} />

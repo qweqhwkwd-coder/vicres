@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { path, type Locale } from "../i18n/ui";
+
+interface Props { lang: Locale; posts: CollectionEntry<"blog">[] }
+const { lang, posts } = Astro.props;
+const fmt = new Intl.DateTimeFormat(lang === "uk" ? "uk-UA" : lang, { day: "numeric", month: "long", year: "numeric" });
+const slug = (id: string) => id.split("/").pop();
+---
+<ul class="posts">
+  {posts.map((p) => (
+    <li>
+      <a href={path(lang, `blog/${slug(p.id)}/`)}>
+        {p.data.cover && <img src={p.data.cover} alt="" loading="lazy">}
+        <div class="body">
+          <time datetime={p.data.date.toISOString().slice(0, 10)}>{fmt.format(p.data.date)}</time>
+          <h3>{p.data.title}</h3>
+          <p>{p.data.description}</p>
+        </div>
+      </a>
+    </li>
+  ))}
+</ul>

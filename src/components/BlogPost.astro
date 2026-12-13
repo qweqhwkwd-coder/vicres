@@ -1,0 +1,41 @@
+---
+import { render, type CollectionEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { ui, path, type Locale } from "../i18n/ui";
+
+interface Props { lang: Locale; post: CollectionEntry<"blog"> }
+const { lang, post } = Astro.props;
+const t = ui[lang];
+const { Content } = await render(post);
+const slug = post.id.split("/").pop();
+const fmt = new Intl.DateTimeFormat(lang === "uk" ? "uk-UA" : lang, { day: "numeric", month: "long", year: "numeric" });
+const words = (post.body ?? "").split(/\s+/).filter(Boolean).length;
+const minutes = Math.max(1, Math.round(words / 200));
+---
+<Base lang={lang} title={post.data.title} description={post.data.description} page={`blog/${slug}/`} current="blog">
+  <article class="article">
+    <div class="wrap">
+      <header>
+        <a class="back" href={path(lang, "blog/")}>{t.blog_back}</a>
+        <h1>{post.data.title}</h1>
+        <p class="meta">
+          <time datetime={post.data.date.toISOString().slice(0, 10)}>{fmt.format(post.data.date)}</time>
+          <span>{minutes} {t.blog_min}</span>
+        </p>
+        <p class="standfirst">{post.data.description}</p>
+      </header>
+      {post.data.cover && (
+        <figure class="wide-fig">
+          <img src={post.data.cover} alt={post.data.coverAlt ?? ""}>
+        </figure>
+      )}
+      <div class="prose">
+        <Content />
+      </div>
+      <aside class="aside-cta">
+        <p><b>{t.blog_cta_t}</b>{t.blog_cta_d}</p>
+        <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+      </aside>
+    </div>
+  </article>
+</Base>

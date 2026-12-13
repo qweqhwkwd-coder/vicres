@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import PostList from "./PostList.astro";
+import { ui, path, type Locale } from "../i18n/ui";
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = ui[lang];
+const posts = (await getCollection("blog", (p) => p.data.lang === lang && !p.data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base lang={lang} title={t.blog_title} description={t.blog_lead} page="blog/" current="blog">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{t.blog_title}</h1>
+      <p>{t.blog_lead}</p>
+    </header>
+    <div class="page-body">
+      {posts.length > 0 ? (
+        <PostList lang={lang} posts={posts} />
+      ) : (
+        <div class="empty-note">
+          <b>{t.blog_empty_t}</b>
+          <p>{t.blog_empty_d}</p>
+          <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+        </div>
+      )}
+    </div>
+  </div>
+</Base>

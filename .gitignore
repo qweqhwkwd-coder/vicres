@@ -14,3 +14,7 @@ desktop.ini
 .vercel/
 node_modules/
 *.log
+
+# Astro
+.astro/
+dist/

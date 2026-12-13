@@ -1,0 +1,89 @@
+---
+import "../styles/fonts.css";
+import "../styles/site.css";
+import { ui, locales, localeLabel, localeName, rtl, path, type Locale } from "../i18n/ui";
+import { EMAIL } from "../site";
+
+interface Props {
+  lang: Locale;
+  title?: string;
+  description?: string;
+  page?: string; // path inside the language, e.g. "blog/" — used for the language switcher and hreflang
+  current?: "blog" | "archive";
+}
+const { lang, title, description, page = "", current } = Astro.props;
+const t = ui[lang];
+const dir = rtl.includes(lang) ? "rtl" : "ltr";
+const fullTitle = title ? `${title} · ${t.portrait_alt}` : t.meta_title;
+const desc = description ?? t.meta_desc;
+const site = Astro.site!;
+const canonical = new URL(path(lang, page), site).href;
+const ogLocale = { en: "en_US", uk: "uk_UA", pl: "pl_PL", he: "he_IL" }[lang];
+const home = path(lang);
+const year = new Date().getFullYear();
+---
+<!DOCTYPE html>
+<html lang={lang} dir={dir}>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{fullTitle}</title>
+<meta name="description" content={desc}>
+<meta name="theme-color" content="#17150F">
+<link rel="canonical" href={canonical}>
+{locales.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l, page), site).href}>)}
+<link rel="alternate" hreflang="x-default" href={new URL(path("en", page), site).href}>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content={fullTitle}>
+<meta property="og:description" content={desc}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={new URL("/og-cover.png", site).href}>
+<meta property="og:locale" content={ogLocale}>
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">{t.skip}</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href={home}><b>{t.portrait_alt}</b><span>{t.brand_role}</span></a>
+    <nav class="nav" id="nav" aria-label={t.nav_label}>
+      <a href={`${home}#prices`}>{t.nav_prices}</a>
+      <a href={path(lang, "blog/")} aria-current={current === "blog" ? "page" : undefined}>{t.nav_blog}</a>
+      <a href={path(lang, "archive/")} aria-current={current === "archive" ? "page" : undefined}>{t.nav_archive}</a>
+      <a href={`${home}#about`}>{t.nav_about}</a>
+      <a href={`${home}#faq`}>{t.nav_faq}</a>
+    </nav>
+    <div class="tools">
+      <nav class="langs" aria-label={t.lang_label}>
+        {locales.map((l) => (
+          <a href={path(l, page)} hreflang={l} lang={l} title={localeName[l]} aria-current={l === lang ? "true" : undefined}>{localeLabel[l]}</a>
+        ))}
+      </nav>
+      <button class="icon-btn menu-btn" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label={t.menu}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="btn small cta" href={`${home}#request`}>{t.cta}</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <slot />
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>© {year} {t.portrait_alt} · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+    <nav aria-label={t.nav_label}>
+      <a href={`${home}#prices`}>{t.foot_prices}</a>
+      <a href={path(lang, "blog/")}>{t.nav_blog}</a>
+      <a href={path(lang, "archive/")}>{t.nav_archive}</a>
+      <a href={`${home}#request`}>{t.foot_request}</a>
+    </nav>
+  </div>
+</footer>
+<script is:inline src="/js/site.js" defer></script>
+</body>
+</html>

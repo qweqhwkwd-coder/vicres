@@ -1,0 +1,57 @@
+---
+import Base from "../layouts/Base.astro";
+import { ui, path, type Locale } from "../i18n/ui";
+import { archive } from "../data/archive";
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = ui[lang];
+const rows = archive;
+
+// Everything a visitor might type for this row, lower-cased, for the search box.
+const searchText = (r: (typeof rows)[number]) =>
+  [r.surname, r.given, r.latin, r.place, r.parents, ...(r.alt ?? [])].filter(Boolean).join(" ").toLowerCase();
+---
+<Base lang={lang} title={t.archive_title} description={t.archive_lead} page="archive/" current="archive">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{t.archive_title}</h1>
+      <p>{t.archive_lead}</p>
+    </header>
+    <div class="page-body">
+      {rows.length === 0 ? (
+        <div class="empty-note">
+          <b>{t.archive_empty_t}</b>
+          <p>{t.archive_empty_d}</p>
+          <a class="btn" href={`${path(lang)}#request`}>{t.cta}</a>
+        </div>
+      ) : (
+        <>
+          <form class="search" role="search" data-archive-search>
+            <label class="visually-hidden" for="aq">{t.archive_search}</label>
+            <input id="aq" name="q" type="search" placeholder={t.archive_search}>
+          </form>
+          <p class="count" data-count></p>
+          <div class="register">
+            <table>
+              <tbody data-rows>
+                {rows.map((r) => (
+                  <tr data-search={searchText(r)}>
+                    <td class="name">{r.surname} {r.given}{r.latin && <small>{r.latin}</small>}</td>
+                    <td>{r.parents ?? "—"}</td>
+                    <td class="num">{r.born ?? "—"}</td>
+                    <td>{r.place ?? "—"}</td>
+                    <td>{r.source}{r.ref && ` · ${r.ref}`}{r.scan && <> · <a href={r.scan}>scan</a></>}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div class="empty" data-empty>
+            <p>{t.archive_empty_d}</p>
+          </div>
+        </>
+      )}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,66 @@
+---
+import Check from "./Check.astro";
+import { ui, type Locale } from "../i18n/ui";
+import { EMAIL } from "../site";
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+<section class="block tint" id="request" aria-labelledby="req-title">
+  <div class="wrap request">
+    <div class="side">
+      <h2 id="req-title">{t.req_title}</h2>
+      <p>{t.req_lead}</p>
+      <ul>
+        {t.req_points.map((p) => <li><Check />{p}</li>)}
+      </ul>
+      <p class="mail">{t.req_mail} <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+    </div>
+
+    <form class="card" data-request novalidate
+      data-sending={t.f_sending} data-ok={t.f_ok} data-fail={t.f_fail} data-check={t.f_check} data-email={EMAIL}>
+      <input type="hidden" name="lang" value={lang}>
+      <div class="field">
+        <label for="f-name">{t.f_name}</label>
+        <input id="f-name" name="name" autocomplete="name" maxlength="120" required aria-describedby="f-name-err">
+        <span class="err" id="f-name-err">{t.f_name_err}</span>
+      </div>
+      <div class="field">
+        <label for="f-email">{t.f_email}</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required dir="ltr" aria-describedby="f-email-err">
+        <span class="err" id="f-email-err">{t.f_email_err}</span>
+      </div>
+      <div class="field wide">
+        <label for="f-who">{t.f_who}</label>
+        <span class="hint" id="f-who-hint">{t.f_who_hint}</span>
+        <textarea id="f-who" name="who" maxlength="5000" required aria-describedby="f-who-hint f-who-err"></textarea>
+        <span class="err" id="f-who-err">{t.f_who_err}</span>
+      </div>
+      <div class="field">
+        <label for="f-place">{t.f_place} <span class="opt">{t.f_optional}</span></label>
+        <input id="f-place" name="place" maxlength="200" placeholder={t.f_place_ph}>
+      </div>
+      <div class="field">
+        <label for="f-years">{t.f_years} <span class="opt">{t.f_optional}</span></label>
+        <input id="f-years" name="years" maxlength="100" placeholder={t.f_years_ph}>
+      </div>
+      <div class="field wide">
+        <label for="f-format">{t.f_format}</label>
+        <select id="f-format" name="format">
+          {t.f_formats.map((o) => <option>{o}</option>)}
+        </select>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="f-company">Company</label>
+        <input id="f-company" name="company" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field wide consent-field">
+        <label class="consent"><input type="checkbox" name="consent" required aria-describedby="f-consent-err"> <span>{t.f_consent}</span></label>
+        <span class="err" id="f-consent-err">{t.f_consent_err}</span>
+      </div>
+      <div class="form-foot"><button class="btn" type="submit">{t.f_submit}</button></div>
+      <div class="status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,138 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Check from "./Check.astro";
+import RequestForm from "./RequestForm.astro";
+import PostList from "./PostList.astro";
+import { ui, path, type Locale } from "../i18n/ui";
+import { archive } from "../data/archive";
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = ui[lang];
+
+const posts = (await getCollection("blog", (p) => p.data.lang === lang && !p.data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 3);
+const hasArchive = archive.length > 0;
+
+const plans = [
+  { t: t.plan1_t, price: t.plan1_price, per: t.plan1_per, items: t.plan1_items, cta: t.plan1_cta, featured: false },
+  { t: t.plan2_t, price: t.plan2_price, per: t.plan2_per, items: t.plan2_items, cta: t.plan2_cta, featured: true, tag: t.plan2_tag },
+  { t: t.plan3_t, price: t.plan3_price, per: t.plan3_per, items: t.plan3_items, cta: t.plan3_cta, featured: false }
+];
+---
+<Base lang={lang}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-title">{t.hero_title}</h1>
+        <p class="lead">{t.hero_lead}</p>
+        <div class="actions">
+          <a class="btn" href="#request">{t.cta}</a>
+          <a class="btn quiet" href={path(lang, "archive/")}>{t.hero_archive}</a>
+        </div>
+        <ul class="creds">
+          <li><Check />{t.cred_years}</li>
+          <li><Check />{t.cred_clients}</li>
+          <li><Check />{t.cred_jewishgen}</li>
+          <li><Check />{t.cred_free}</li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="/img/victoria.jpg" alt={t.portrait_alt} width="1037" height="1516" fetchpriority="high">
+        <figcaption>{t.portrait_cap}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block tint" id="prices" aria-labelledby="prices-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="prices-title">{t.prices_title}</h2>
+        <p>{t.prices_lead}</p>
+      </div>
+      <div class="plans">
+        {plans.map((p) => (
+          <article class:list={["plan", { featured: p.featured }]}>
+            {p.tag && <span class="tag">{p.tag}</span>}
+            <h3>{p.t}</h3>
+            <p class="price">{p.price}</p>
+            <p class="per">{p.per}</p>
+            <ul>{p.items.map((i) => <li><Check />{i}</li>)}</ul>
+            <a class:list={["btn", { quiet: !p.featured }]} href="#request">{p.cta}</a>
+          </article>
+        ))}
+      </div>
+      <div class="extras">
+        <p><b>{t.extra1_t}</b>{t.extra1_d}</p>
+        <p><b>{t.extra2_t}</b>{t.extra2_d}</p>
+        <p><b>{t.extra3_t}</b>{t.extra3_d}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="head"><h2 id="how-title">{t.how_title}</h2></div>
+      <ol class="steps">
+        {t.steps.map((s) => <li><h3>{s.t}</h3><p>{s.d}</p></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="block tint" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <div class="head about-head"><h2 id="about-title">{t.about_title}</h2></div>
+        {t.about_p.map((p) => <p>{p}</p>)}
+      </div>
+      <dl class="facts">
+        {t.facts.map((f) => <div><dt>{f.t}</dt><dd>{f.d}</dd></div>)}
+      </dl>
+    </div>
+  </section>
+
+  {posts.length > 0 && (
+    <section class="block" aria-labelledby="blog-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="blog-title">{t.blog_title}</h2>
+          <p>{t.blog_lead}</p>
+        </div>
+        <PostList lang={lang} posts={posts} />
+        <p class="more"><a href={path(lang, "blog/")}>{t.blog_all}</a></p>
+      </div>
+    </section>
+  )}
+
+  {hasArchive && (
+    <section class="block tint" aria-labelledby="arch-title">
+      <div class="wrap teaser">
+        <figure>
+          <img src="/img/archive/doc-2.jpg" alt="" loading="lazy" width="1500" height="1125">
+        </figure>
+        <div>
+          <h2 id="arch-title">{t.archive_title}</h2>
+          <p class="desc">{t.archive_lead}</p>
+          <form class="search" action={path(lang, "archive/")} role="search">
+            <label class="visually-hidden" for="q">{t.archive_search}</label>
+            <input id="q" name="q" type="search" placeholder={t.archive_search}>
+            <button class="btn" type="submit">{t.archive_search_btn}</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="head"><h2 id="faq-title">{t.faq_title}</h2></div>
+      <div class="faq">
+        {t.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
+  <RequestForm lang={lang} />
+</Base>

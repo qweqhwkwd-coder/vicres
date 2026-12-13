@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import { ui } from "../i18n/ui";
+const t = ui.en;
+---
+<Base lang="en" title={t.notfound_t}>
+  <div class="wrap notfound">
+    <h1>{t.notfound_t}</h1>
+    <p>{t.notfound_d}</p>
+    <a class="btn" href="/">{t.notfound_home}</a>
+  </div>
+</Base>
