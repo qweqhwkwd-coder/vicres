@@ -1,43 +1,4 @@
 {
   "_help": "One entry per archive case. Run: python tools/import_archive.py  (paths are relative to this file's folder).",
-  "cases": [
-    {
-      "slug": "rivne-1931-vital-records",
-      "source": "../../sources/Рівне 1931 метрики/Індекс_1931_метрики_Рівне.xlsx",
-      "scans": "../../sources/Рівне 1931 метрики/скани",
-      "place": { "uk": "Рівне", "en": "Rivne (Równe)", "pl": "Równe", "he": "רובנה" },
-      "year": "1931",
-      "title": {
-        "uk": "Метричні записи євреїв Рівного, 1931",
-        "en": "Jewish vital records of Rivne (Równe), 1931",
-        "pl": "Metryki żydowskie z Równego, 1931",
-        "he": "רישומי מרשם יהודיים מרובנה, 1931"
-      },
-      "summary": {
-        "uk": "Народження, шлюби й смерті за чотири квартали та виписки про народження. Записи польською, індекс складено за фото сторінок.",
-        "en": "Births, marriages and deaths for all four quarters, plus birth extracts. Records are in Polish; the index was compiled from photographs of the pages.",
-        "pl": "Urodzenia, małżeństwa i zgony za cztery kwartały oraz wypisy urodzeń. Zapisy po polsku; indeks sporządzono na podstawie zdjęć stron.",
-        "he": "לידות, נישואין ופטירות בארבעת הרבעונים, וכן תמציות לידה. הרישומים בפולנית; האינדקס נערך לפי צילומי הדפים."
-      }
-    },
-    {
-      "slug": "rivne-1932-vital-records",
-      "source": "../../sources/Рівне 1932 метрики/Індекс_1932_метрики_Рівне_оновлено.xlsx",
-      "scans": "../../sources/Рівне 1932 метрики/скани",
-      "place": { "uk": "Рівне", "en": "Rivne (Równe)", "pl": "Równe", "he": "רובנה" },
-      "year": "1932",
-      "title": {
-        "uk": "Метричні записи євреїв Рівного, 1932",
-        "en": "Jewish vital records of Rivne (Równe), 1932",
-        "pl": "Metryki żydowskie z Równego, 1932",
-        "he": "רישומי מרשם יהודיים מרובנה, 1932"
-      },
-      "summary": {
-        "uk": "Алфавітний індекс, шлюби, народження з книги рабинату та WYKAZ — перелік виданих витягів. Записи польською, індекс складено за фото сторінок.",
-        "en": "An alphabetical index, marriages, births from the rabbinate book and the WYKAZ list of issued extracts. Records are in Polish; the index was compiled from photographs of the pages.",
-        "pl": "Indeks alfabetyczny, małżeństwa, urodzenia z księgi rabinatu oraz WYKAZ wydanych wyciągów. Zapisy po polsku; indeks sporządzono na podstawie zdjęć stron.",
-        "he": "אינדקס אלפביתי, נישואין, לידות מספר הרבנות ורשימת WYKAZ של תמציות שהונפקו. הרישומים בפולנית; האינדקס נערך לפי צילומי הדפים."
-      }
-    }
-  ]
+  "cases": []
 }
