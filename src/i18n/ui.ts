@@ -114,23 +114,18 @@ type Dict = {
   f_check: string;
 
   ar_back: string;
-  ar_scans: string;
   ar_records: string;
   ar_sections: string;
   ar_search: string;
   ar_search_ph: string;
   ar_found: string;
   ar_none: string;
-  ar_scan: string;
-  ar_open: string;
-  ar_prev: string;
-  ar_next: string;
-  ar_close: string;
   ar_cta_t: string;
   ar_cta_d: string;
   ar_note: string;
   ar_list_t: string;
   ar_ref: string;
+  ar_about: string;
   foot_rights: string;
   foot_prices: string;
   foot_request: string;
@@ -142,7 +137,7 @@ type Dict = {
 export const ui: Record<Locale, Dict> = {
   en: {
     meta_title: "Victoria Chymshyt — Jewish genealogy research in Ukraine and Europe",
-    meta_desc: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. Archives of Ukraine and Europe, specialising in Volhynia.",
+    meta_desc: "I research the history of Jewish families and help rebuild family trees from surviving archival documents. Archives of Ukraine and Europe.",
     skip: "Skip to content",
     brand_role: "Jewish genealogy researcher",
     nav_prices: "Services & prices",
@@ -200,11 +195,11 @@ export const ui: Record<Locale, Dict> = {
 
     about_title: "About me",
     about_p: [
-      "For more than fifteen years I have worked in the archives of Ukraine and Europe. My specialisation is the Jewish families of Volhynia. Over these years I have gained access to many archives and databases that are hard to reach on your own.",
+      "For more than fifteen years I have worked in the archives of Ukraine and Europe. My specialisation is Jewish families. Over these years I have gained access to many archives and databases that are hard to reach on your own.",
       "I studied Jewish History and Culture at the University of Warsaw and worked at the POLIN Museum of the History of Polish Jews. I have indexed handwritten records and inscriptions from Jewish gravestones."
     ],
     facts: [
-      { t: "Specialisation", d: "Jewish families of Volhynia" },
+      { t: "Specialisation", d: "Jewish families" },
       { t: "Archives", d: "Ukraine and Europe" },
       { t: "Reports in", d: "English, Ukrainian, Polish" },
       { t: "Clients", d: "Thousands, around the world" },
@@ -223,7 +218,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Tell me what you know. The first conversation is free.",
 
     archive_title: "Archive",
-    archive_lead: "Digitised documents, tables and lists of people that I have deciphered.",
+    archive_lead: "Tables, lists of people and document texts that I have deciphered.",
     archive_empty_t: "The archive is being prepared",
     archive_empty_d: "I am digitising documents and lists of people right now. If you are looking for a specific person or town, write to me — I may already have the record.",
     archive_search: "Surname or town",
@@ -265,23 +260,18 @@ export const ui: Record<Locale, Dict> = {
     f_check: "Please check the highlighted fields.",
 
     ar_back: "All cases",
-    ar_scans: "scans",
     ar_records: "records",
     ar_sections: "Sections",
     ar_search: "Search this case",
     ar_search_ph: "Name, surname or parents",
     ar_found: "Found",
     ar_none: "Nothing found in this case. Try another spelling — or ask me to search other records.",
-    ar_scan: "Scan",
-    ar_open: "Open full size",
-    ar_prev: "Previous",
-    ar_next: "Next",
-    ar_close: "Close",
     ar_cta_t: "Didn’t find your family?",
     ar_cta_d: "This is only a small part of the records I work with. I will search other books and archives for you.",
-    ar_note: "The index was compiled from photographs of the pages. Names are spelled as in the document; reading errors are possible — check the scan.",
+    ar_note: "The index was compiled from the original documents. Names are spelled as in the document; reading errors are possible.",
     ar_list_t: "Archive cases",
     ar_ref: "Archival reference",
+    ar_about: "About the case",
     foot_rights: "All rights reserved.",
     foot_prices: "Prices",
     foot_request: "Request",
@@ -292,7 +282,7 @@ export const ui: Record<Locale, Dict> = {
 
   uk: {
     meta_title: "Вікторія Чимшит — єврейська генеалогія, архіви України та Європи",
-    meta_desc: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Архіви України та Європи, спеціалізація — Волинь.",
+    meta_desc: "Досліджую історію єврейських родин та допомагаю відбудувати родовід з наявних архівних документів. Архіви України та Європи.",
     skip: "Перейти до змісту",
     brand_role: "Дослідниця єврейської генеалогії",
     nav_prices: "Послуги й ціни",
@@ -350,11 +340,11 @@ export const ui: Record<Locale, Dict> = {
 
     about_title: "Про мене",
     about_p: [
-      "Понад п’ятнадцять років я працюю в архівах України та Європи. Моя спеціалізація — єврейські родини Волині. За цей час з’явився доступ до багатьох архівів і баз даних, які непросто знайти самостійно.",
+      "Понад п’ятнадцять років я працюю в архівах України та Європи. Моя спеціалізація — єврейські родини. За цей час з’явився доступ до багатьох архівів і баз даних, які непросто знайти самостійно.",
       "Вивчала єврейську історію та культуру у Варшавському університеті, працювала в Музеї історії польських євреїв POLIN. Індексувала рукописні записи й написи на єврейських надгробках."
     ],
     facts: [
-      { t: "Спеціалізація", d: "Єврейські родини Волині" },
+      { t: "Спеціалізація", d: "Єврейські родини" },
       { t: "Архіви", d: "Україна та Європа" },
       { t: "Пишу звіти", d: "англійською, українською, польською" },
       { t: "Клієнти", d: "Тисячі, по всьому світу" },
@@ -373,7 +363,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Напишіть, що знаєте. Перша розмова безкоштовна.",
 
     archive_title: "Архів",
-    archive_lead: "Оцифровані документи, таблиці й списки людей, які я розшифрувала.",
+    archive_lead: "Таблиці, списки людей і тексти документів, які я розшифрувала.",
     archive_empty_t: "Архів готується",
     archive_empty_d: "Зараз я оцифровую документи і списки людей. Якщо шукаєте конкретну людину чи місто, напишіть мені — можливо, запис у мене вже є.",
     archive_search: "Прізвище або місто",
@@ -415,23 +405,18 @@ export const ui: Record<Locale, Dict> = {
     f_check: "Перевірте виділені поля.",
 
     ar_back: "Усі справи",
-    ar_scans: "сканів",
     ar_records: "записів",
     ar_sections: "Розділи",
     ar_search: "Пошук у цій справі",
     ar_search_ph: "Ім’я, прізвище або батьки",
     ar_found: "Знайдено",
     ar_none: "У цій справі нічого не знайдено. Спробуйте інше написання — або попросіть мене пошукати в інших записах.",
-    ar_scan: "Скан",
-    ar_open: "Відкрити в повному розмірі",
-    ar_prev: "Попередній",
-    ar_next: "Наступний",
-    ar_close: "Закрити",
     ar_cta_t: "Не знайшли свою родину?",
     ar_cta_d: "Тут лише мала частина записів, з якими я працюю. Я пошукаю для вас в інших книгах та архівах.",
-    ar_note: "Індекс складено за фото сторінок. Імена записано так, як у документі; можливі помилки прочитання — звіряйтеся зі сканом.",
+    ar_note: "Індекс складено за оригінальними документами. Імена записано так, як у документі; можливі помилки прочитання.",
     ar_list_t: "Архівні справи",
     ar_ref: "Архівний шифр",
+    ar_about: "Про справу",
     foot_rights: "Усі права захищено.",
     foot_prices: "Ціни",
     foot_request: "Заявка",
@@ -442,7 +427,7 @@ export const ui: Record<Locale, Dict> = {
 
   pl: {
     meta_title: "Victoria Chymshyt — genealogia żydowska w archiwach Ukrainy i Europy",
-    meta_desc: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Archiwa Ukrainy i Europy, specjalizacja — Wołyń.",
+    meta_desc: "Badam historię żydowskich rodzin i pomagam odtworzyć drzewo genealogiczne na podstawie zachowanych dokumentów archiwalnych. Archiwa Ukrainy i Europy.",
     skip: "Przejdź do treści",
     brand_role: "Badaczka genealogii żydowskiej",
     nav_prices: "Usługi i ceny",
@@ -500,11 +485,11 @@ export const ui: Record<Locale, Dict> = {
 
     about_title: "O mnie",
     about_p: [
-      "Od ponad piętnastu lat pracuję w archiwach Ukrainy i Europy. Specjalizuję się w żydowskich rodzinach Wołynia. Przez te lata zyskałam dostęp do wielu archiwów i baz danych, do których trudno dotrzeć samodzielnie.",
+      "Od ponad piętnastu lat pracuję w archiwach Ukrainy i Europy. Specjalizuję się w rodzinach żydowskich. Przez te lata zyskałam dostęp do wielu archiwów i baz danych, do których trudno dotrzeć samodzielnie.",
       "Studiowałam historię i kulturę Żydów na Uniwersytecie Warszawskim i pracowałam w Muzeum Historii Żydów Polskich POLIN. Indeksowałam rękopiśmienne zapisy i inskrypcje z żydowskich nagrobków."
     ],
     facts: [
-      { t: "Specjalizacja", d: "Żydowskie rodziny Wołynia" },
+      { t: "Specjalizacja", d: "Rodziny żydowskie" },
       { t: "Archiwa", d: "Ukraina i Europa" },
       { t: "Raporty po", d: "angielsku, ukraińsku, polsku" },
       { t: "Klienci", d: "Tysiące, na całym świecie" },
@@ -523,7 +508,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "Napisz, co wiesz. Pierwsza rozmowa jest bezpłatna.",
 
     archive_title: "Archiwum",
-    archive_lead: "Zdigitalizowane dokumenty, tabele i listy osób, które odczytałam.",
+    archive_lead: "Tabele, listy osób i teksty dokumentów, które odczytałam.",
     archive_empty_t: "Archiwum jest w przygotowaniu",
     archive_empty_d: "Właśnie digitalizuję dokumenty i listy osób. Jeśli szukasz konkretnej osoby lub miejscowości, napisz do mnie — być może mam już ten zapis.",
     archive_search: "Nazwisko lub miejscowość",
@@ -565,23 +550,18 @@ export const ui: Record<Locale, Dict> = {
     f_check: "Sprawdź zaznaczone pola.",
 
     ar_back: "Wszystkie sprawy",
-    ar_scans: "skanów",
     ar_records: "wpisów",
     ar_sections: "Sekcje",
     ar_search: "Szukaj w tej sprawie",
     ar_search_ph: "Imię, nazwisko lub rodzice",
     ar_found: "Znaleziono",
     ar_none: "W tej sprawie nic nie znaleziono. Spróbuj innej pisowni — albo poproś mnie o poszukiwania w innych zapisach.",
-    ar_scan: "Skan",
-    ar_open: "Otwórz w pełnym rozmiarze",
-    ar_prev: "Poprzedni",
-    ar_next: "Następny",
-    ar_close: "Zamknij",
     ar_cta_t: "Nie znalazłeś swojej rodziny?",
     ar_cta_d: "To tylko niewielka część zapisów, z którymi pracuję. Poszukam dla Ciebie w innych księgach i archiwach.",
-    ar_note: "Indeks sporządzono na podstawie zdjęć stron. Imiona zapisano tak jak w dokumencie; możliwe są błędy odczytu — sprawdź skan.",
+    ar_note: "Indeks sporządzono na podstawie oryginalnych dokumentów. Imiona zapisano tak jak w dokumencie; możliwe są błędy odczytu.",
     ar_list_t: "Sprawy archiwalne",
     ar_ref: "Sygnatura archiwalna",
+    ar_about: "O sprawie",
     foot_rights: "Wszelkie prawa zastrzeżone.",
     foot_prices: "Ceny",
     foot_request: "Zgłoszenie",
@@ -592,7 +572,7 @@ export const ui: Record<Locale, Dict> = {
 
   he: {
     meta_title: "ויקטוריה צ׳ימשית — מחקר גנאלוגי יהודי בארכיונים של אוקראינה ואירופה",
-    meta_desc: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. ארכיונים באוקראינה ובאירופה, בהתמחות בווהלין.",
+    meta_desc: "אני חוקרת את ההיסטוריה של משפחות יהודיות ועוזרת לשחזר את אילן היוחסין מתוך מסמכי הארכיון שנשתמרו. ארכיונים באוקראינה ובאירופה.",
     skip: "דלג לתוכן",
     brand_role: "חוקרת גנאלוגיה יהודית",
     nav_prices: "שירותים ומחירים",
@@ -650,11 +630,11 @@ export const ui: Record<Locale, Dict> = {
 
     about_title: "אודותיי",
     about_p: [
-      "כבר יותר מחמש עשרה שנה אני עובדת בארכיונים של אוקראינה ואירופה. ההתמחות שלי היא משפחות יהודיות מווהלין. במהלך השנים צברתי גישה לארכיונים ולמאגרי מידע רבים שקשה להגיע אליהם לבד.",
+      "כבר יותר מחמש עשרה שנה אני עובדת בארכיונים של אוקראינה ואירופה. ההתמחות שלי היא משפחות יהודיות. במהלך השנים צברתי גישה לארכיונים ולמאגרי מידע רבים שקשה להגיע אליהם לבד.",
       "למדתי היסטוריה ותרבות יהודית באוניברסיטת ורשה ועבדתי במוזיאון פולין לתולדות יהודי פולין. עסקתי באינדוקס של רשומות בכתב יד ושל כתובות ממצבות יהודיות."
     ],
     facts: [
-      { t: "התמחות", d: "משפחות יהודיות מווהלין" },
+      { t: "התמחות", d: "משפחות יהודיות" },
       { t: "ארכיונים", d: "אוקראינה ואירופה" },
       { t: "דוחות ב", d: "אנגלית, אוקראינית, פולנית" },
       { t: "לקוחות", d: "אלפים, ברחבי העולם" },
@@ -673,7 +653,7 @@ export const ui: Record<Locale, Dict> = {
     blog_cta_d: "כתבו לי מה ידוע לכם. השיחה הראשונה ללא תשלום.",
 
     archive_title: "ארכיון",
-    archive_lead: "מסמכים סרוקים, טבלאות ורשימות שמות שפענחתי.",
+    archive_lead: "טבלאות, רשימות שמות וטקסטים של מסמכים שפענחתי.",
     archive_empty_t: "הארכיון בהכנה",
     archive_empty_d: "אני סורקת עכשיו מסמכים ורשימות שמות. אם אתם מחפשים אדם או עיירה מסוימים, כתבו לי — ייתכן שהרשומה כבר אצלי.",
     archive_search: "שם משפחה או עיירה",
@@ -715,23 +695,18 @@ export const ui: Record<Locale, Dict> = {
     f_check: "נא לבדוק את השדות המסומנים.",
 
     ar_back: "כל התיקים",
-    ar_scans: "סריקות",
     ar_records: "רשומות",
     ar_sections: "חלקים",
     ar_search: "חיפוש בתיק הזה",
     ar_search_ph: "שם פרטי, שם משפחה או הורים",
     ar_found: "נמצאו",
     ar_none: "לא נמצא דבר בתיק הזה. נסו איות אחר — או בקשו ממני לחפש ברשומות אחרות.",
-    ar_scan: "סריקה",
-    ar_open: "פתיחה בגודל מלא",
-    ar_prev: "הקודם",
-    ar_next: "הבא",
-    ar_close: "סגירה",
     ar_cta_t: "לא מצאתם את המשפחה שלכם?",
     ar_cta_d: "זה רק חלק קטן מהרשומות שאני עובדת איתן. אחפש עבורכם בספרים ובארכיונים נוספים.",
-    ar_note: "האינדקס נערך לפי צילומי הדפים. השמות נכתבו כמו במסמך; ייתכנו טעויות קריאה — בדקו מול הסריקה.",
+    ar_note: "האינדקס נערך לפי המסמכים המקוריים. השמות נכתבו כמו במסמך; ייתכנו טעויות קריאה.",
     ar_list_t: "תיקי ארכיון",
     ar_ref: "סימול ארכיוני",
+    ar_about: "על התיק",
     foot_rights: "כל הזכויות שמורות.",
     foot_prices: "מחירים",
     foot_request: "פנייה",

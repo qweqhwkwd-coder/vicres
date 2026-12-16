@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { ui, path, type Locale } from "../i18n/ui";
-import { cases, recordCount, scanUrl } from "../data/archive";
+import { cases, recordCount } from "../data/archive";
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
@@ -43,10 +43,9 @@ const t = ui[lang];
             {cases.map((c) => (
               <li>
                 <a class="case-card" href={path(lang, `archive/${c.slug}/`)}>
-                  <img src={scanUrl(c, 1, "thumb")} alt="" loading="lazy" width="420" height="315">
                   <span class="case-body">
                     <b>{c.title[lang]}</b>
-                    <span class="case-meta">{recordCount(c)} {t.ar_records}, {c.scans.length} {t.ar_scans}</span>
+                    <span class="case-meta">{recordCount(c)} {t.ar_records}{c.archiveRef && <>. {t.ar_ref}: {c.archiveRef}</>}</span>
                     <span class="case-sum">{c.summary[lang]}</span>
                   </span>
                 </a>

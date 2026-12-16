@@ -5,7 +5,7 @@ title: "Post title"
 description: "One or two sentences for the card and for search engines."
 date: 2027-01-15
 lang: uk            # en | uk | pl | he
-cover: /img/archive/doc-2.jpg   # optional
+cover: /img/<file>.jpg   # optional; never photos or scans of archive documents
 coverAlt: "What the picture shows"
 ---
 

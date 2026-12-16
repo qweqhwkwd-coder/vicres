@@ -1,12 +1,12 @@
 // Archive cases. Each case is one JSON file in src/data/archive/, made by
-// tools/import_archive.py from a spreadsheet + a folder of scans
+// tools/import_archive.py from index spreadsheets and transcribed texts
 // (list of cases: tools/archive-cases.json). Do not edit the JSON by hand.
+// Only tables and texts are published â€” never scans or photos of documents.
 import type { Locale } from "../i18n/ui";
-import { SCANS_BASE } from "../site";
 
-export type ArchiveRow = { c: string[]; s: number | null };
+export type ArchiveRow = { c: string[] };
 export type ArchiveTable = { name: string; columns: string[]; rows: ArchiveRow[] };
-export type ArchiveScan = { n: number; file: string; img: string; w: number; h: number };
+export type ArchiveText = { title: string; body: string };
 export type ArchiveCase = {
   slug: string;
   place: Record<Locale, string>;
@@ -14,7 +14,8 @@ export type ArchiveCase = {
   title: Record<Locale, string>;
   summary: Record<Locale, string>;
   archiveRef: string;
-  scans: ArchiveScan[];
+  about: Partial<Record<Locale, string[]>>;
+  texts: ArchiveText[];
   tables: ArchiveTable[];
 };
 
@@ -30,5 +31,6 @@ export const isPlaceholder = (r: ArchiveRow) => r.c.some((v) => v.startsWith("[Ð
 export const recordCount = (c: ArchiveCase) =>
   c.tables.reduce((n, t) => n + t.rows.filter((r) => !isPlaceholder(r)).length, 0);
 
-export const scanUrl = (c: ArchiveCase, n: number, size: "full" | "thumb" = "full") =>
-  `${SCANS_BASE}/${c.slug}/${size}/${c.scans[n - 1].img}`;
+// Paragraphs about the case in this language; falls back to Ukrainian, then English.
+export const aboutText = (c: ArchiveCase, lang: Locale): string[] =>
+  c.about?.[lang] ?? c.about?.uk ?? c.about?.en ?? [];

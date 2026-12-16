@@ -159,35 +159,4 @@
     cIn.addEventListener("input", function () { clearTimeout(ct); ct = setTimeout(cRun, 150); });
     cs.addEventListener("submit", function (e) { e.preventDefault(); cRun(); });
   }
-
-  // ---------- archive: scan viewer ----------
-  var dlg = document.querySelector("[data-viewer]");
-  if (dlg && dlg.showModal) {
-    var urls = JSON.parse(dlg.dataset.urls), cur = 1;
-    var img = dlg.querySelector("[data-viewer-img]"), cap = dlg.querySelector("[data-viewer-cap]"), open = dlg.querySelector("[data-viewer-open]");
-    var label = dlg.getAttribute("aria-label");
-    function show(n) {
-      cur = Math.min(Math.max(n, 1), urls.length);
-      img.src = urls[cur - 1];
-      img.alt = label + " " + cur;
-      cap.textContent = label + " " + cur + " / " + urls.length;
-      open.href = urls[cur - 1];
-    }
-    document.addEventListener("click", function (e) {
-      var a = e.target.closest("a[data-scan]");
-      if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
-      e.preventDefault();
-      show(+a.dataset.scan);
-      dlg.showModal();
-    });
-    dlg.querySelector("[data-viewer-prev]").addEventListener("click", function () { show(cur - 1); });
-    dlg.querySelector("[data-viewer-next]").addEventListener("click", function () { show(cur + 1); });
-    dlg.querySelector("[data-viewer-close]").addEventListener("click", function () { dlg.close(); });
-    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener("keydown", function (e) {
-      var rtl = document.documentElement.dir === "rtl";
-      if (e.key === "ArrowRight") show(cur + (rtl ? -1 : 1));
-      if (e.key === "ArrowLeft") show(cur + (rtl ? 1 : -1));
-    });
-  }
 })();
