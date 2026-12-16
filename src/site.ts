@@ -1,5 +1,3 @@
-// One place for things that change: the public address, contact email.
-// When the own domain is bought, change SITE_URL here (and in astro.config.mjs).
-export const SITE_URL = "https://genealogy-victoria.vercel.app";
+// One place for things that change.
+// The public address is not here: it comes from the SITE_URL environment variable (see astro.config.mjs).
 export const EMAIL = "rivnejew@gmail.com";
-

@@ -107,6 +107,8 @@ type Dict = {
   f_formats: string[];
   f_consent: string;
   f_consent_err: string;
+  privacy_title: string;
+  privacy_link: string;
   f_submit: string;
   f_sending: string;
   f_ok: string;
@@ -252,6 +254,8 @@ export const ui: Record<Locale, Dict> = {
     f_format: "What are you interested in",
     f_formats: ["Not sure yet, I'd like to talk", "Finding one document", "Family research"],
     f_consent: "I agree that this data will be used only to reply to my request.",
+    privacy_title: "Privacy",
+    privacy_link: "How your data is handled",
     f_consent_err: "Please tick this box so I can reply.",
     f_submit: "Send request",
     f_sending: "Sending…",
@@ -397,6 +401,8 @@ export const ui: Record<Locale, Dict> = {
     f_format: "Що вас цікавить",
     f_formats: ["Ще не знаю, потрібна розмова", "Пошук одного документа", "Дослідження родини"],
     f_consent: "Погоджуюсь, що ці дані будуть використані лише для відповіді на мою заявку.",
+    privacy_title: "Конфіденційність",
+    privacy_link: "Як я обробляю дані",
     f_consent_err: "Поставте позначку, щоб я могла відповісти.",
     f_submit: "Надіслати заявку",
     f_sending: "Надсилаю…",
@@ -542,6 +548,8 @@ export const ui: Record<Locale, Dict> = {
     f_format: "Co Cię interesuje",
     f_formats: ["Jeszcze nie wiem, chcę porozmawiać", "Odnalezienie jednego dokumentu", "Badanie rodziny"],
     f_consent: "Zgadzam się, aby te dane zostały użyte wyłącznie do odpowiedzi na moje zgłoszenie.",
+    privacy_title: "Prywatność",
+    privacy_link: "Jak przetwarzam dane",
     f_consent_err: "Zaznacz to pole, żebym mogła odpowiedzieć.",
     f_submit: "Wyślij zgłoszenie",
     f_sending: "Wysyłam…",
@@ -687,6 +695,8 @@ export const ui: Record<Locale, Dict> = {
     f_format: "מה מעניין אתכם",
     f_formats: ["עוד לא יודעים, רוצים לדבר", "איתור מסמך אחד", "מחקר משפחתי"],
     f_consent: "אני מסכים/ה שהפרטים ישמשו רק כדי להשיב לפנייה שלי.",
+    privacy_title: "פרטיות",
+    privacy_link: "איך אני מטפלת בפרטים",
     f_consent_err: "נא לסמן כדי שאוכל להשיב.",
     f_submit: "שליחת הפנייה",
     f_sending: "שולחת…",

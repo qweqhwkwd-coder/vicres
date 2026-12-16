@@ -1,6 +1,6 @@
 ---
 import Check from "./Check.astro";
-import { ui, type Locale } from "../i18n/ui";
+import { ui, path, type Locale } from "../i18n/ui";
 import { EMAIL } from "../site";
 
 interface Props { lang: Locale }
@@ -57,6 +57,7 @@ const t = ui[lang];
       </div>
       <div class="field wide consent-field">
         <label class="consent"><input type="checkbox" name="consent" required aria-describedby="f-consent-err"> <span>{t.f_consent}</span></label>
+        <a class="consent-link" href={path(lang, "privacy/")}>{t.privacy_link}</a>
         <span class="err" id="f-consent-err">{t.f_consent_err}</span>
       </div>
       <div class="form-foot"><button class="btn" type="submit">{t.f_submit}</button></div>

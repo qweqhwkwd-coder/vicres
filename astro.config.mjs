@@ -2,8 +2,9 @@
 import { defineConfig } from "astro/config";
 import vercel from "@astrojs/vercel";
 
-// Public address of the site. Change it when the own domain is connected.
-const SITE_URL = "https://genealogy-victoria.vercel.app";
+// Public address of the site. On Vercel set the environment variable SITE_URL to the own domain
+// (e.g. https://example.com) and redeploy — canonical links, sitemap, robots.txt and previews follow it.
+const SITE_URL = (process.env.SITE_URL || "https://genealogy-victoria.vercel.app").replace(/\/+$/, "");
 
 export default defineConfig({
   site: SITE_URL,

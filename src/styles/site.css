@@ -338,3 +338,5 @@ form.card{background:var(--surface);border:1px solid var(--line);border-radius:v
 [dir="rtl"] .faq summary{padding:18px 0 18px 40px}
 .about-head{margin-bottom:20px}
 body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
+.consent-link{display:inline-block;font-size:.88rem;margin-top:6px}
+.privacy h2{font-size:1.25rem;margin:1.8em 0 .4em}

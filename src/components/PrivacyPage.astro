@@ -1,0 +1,80 @@
+---
+// Privacy notice for the request form. Plain facts about how the site works; change here if anything changes
+// (another email service, analytics, cookies).
+import Base from "../layouts/Base.astro";
+import { ui, type Locale } from "../i18n/ui";
+import { EMAIL } from "../site";
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = ui[lang];
+
+type Section = { h: string; p: string };
+const text: Record<Locale, { lead: string; s: Section[]; updated: string }> = {
+  uk: {
+    lead: "Коротко про те, що відбувається з даними, які ви надсилаєте через форму заявки.",
+    s: [
+      { h: "Хто обробляє дані", p: `Вікторія Чимшит, дослідниця єврейської генеалогії. Пошта для будь-яких питань: ${EMAIL}.` },
+      { h: "Які дані", p: "Лише те, що ви самі вписуєте у форму: ім’я, email, відомості про родину, місто та роки." },
+      { h: "Навіщо", p: "Щоб відповісти на вашу заявку й обговорити дослідження. Дані не продаються, не передаються іншим людям і не використовуються для розсилок." },
+      { h: "Як вони передаються", p: "Форма надсилає лист на мою пошту через поштовий сервіс Resend. Сайт розміщено на Vercel. Ці сервіси обробляють дані лише для того, щоб сайт працював і лист дійшов." },
+      { h: "Скільки зберігаються", p: "Листування зберігається в моїй пошті, поки воно потрібне для роботи над вашим запитом. Напишіть мені — і я його видалю." },
+      { h: "Cookies і аналітика", p: "Сайт не використовує cookies, лічильники відвідувань і рекламні сервіси." },
+      { h: "Ваші права", p: `Ви можете дізнатися, які ваші дані в мене є, виправити або видалити їх. Достатньо написати на ${EMAIL}.` },
+    ],
+    updated: "Оновлено: грудень 2026",
+  },
+  en: {
+    lead: "A short note on what happens to the details you send through the request form.",
+    s: [
+      { h: "Who handles the data", p: `Victoria Chymshyt, Jewish genealogy researcher. Email for any questions: ${EMAIL}.` },
+      { h: "What data", p: "Only what you type into the form yourself: your name, email, what you know about your family, the town and the years." },
+      { h: "Why", p: "To reply to your request and discuss the research. Your data is not sold, not shared with other people and not used for newsletters." },
+      { h: "How it is sent", p: "The form sends an email to my inbox through the email service Resend. The site is hosted on Vercel. These services process the data only so that the site works and the email arrives." },
+      { h: "How long it is kept", p: "Our correspondence stays in my inbox for as long as it is needed for your request. Write to me and I will delete it." },
+      { h: "Cookies and analytics", p: "The site uses no cookies, visitor counters or advertising services." },
+      { h: "Your rights", p: `You can ask what data I hold about you, and have it corrected or deleted. Just write to ${EMAIL}.` },
+    ],
+    updated: "Updated: December 2026",
+  },
+  pl: {
+    lead: "Krótko o tym, co dzieje się z danymi wysłanymi przez formularz zgłoszenia.",
+    s: [
+      { h: "Kto przetwarza dane", p: `Victoria Chymshyt, badaczka genealogii żydowskiej. Adres do wszelkich pytań: ${EMAIL}.` },
+      { h: "Jakie dane", p: "Tylko to, co sami wpiszą Państwo w formularz: imię, e-mail, informacje o rodzinie, miejscowość i lata." },
+      { h: "W jakim celu", p: "Aby odpowiedzieć na zgłoszenie i omówić badania. Dane nie są sprzedawane, przekazywane innym osobom ani używane do newsletterów." },
+      { h: "Jak są przesyłane", p: "Formularz wysyła wiadomość na moją skrzynkę przez usługę pocztową Resend. Strona jest hostowana w Vercel. Te usługi przetwarzają dane wyłącznie po to, by strona działała, a wiadomość dotarła." },
+      { h: "Jak długo są przechowywane", p: "Korespondencja pozostaje w mojej skrzynce tak długo, jak jest potrzebna do pracy nad zgłoszeniem. Wystarczy napisać, a ją usunę." },
+      { h: "Cookies i analityka", p: "Strona nie używa plików cookies, liczników odwiedzin ani usług reklamowych." },
+      { h: "Państwa prawa", p: `Mogą Państwo zapytać, jakie dane posiadam, poprosić o ich poprawienie lub usunięcie. Wystarczy napisać na ${EMAIL}.` },
+    ],
+    updated: "Aktualizacja: grudzień 2026",
+  },
+  he: {
+    lead: "בקצרה: מה קורה לפרטים שאתם שולחים דרך טופס הפנייה.",
+    s: [
+      { h: "מי מטפל בפרטים", p: `ויקטוריה צ׳ימשית, חוקרת גנאלוגיה יהודית. דוא״ל לכל שאלה: ${EMAIL}.` },
+      { h: "אילו פרטים", p: "רק מה שאתם עצמכם כותבים בטופס: שם, דוא״ל, מידע על המשפחה, העיירה והשנים." },
+      { h: "לשם מה", p: "כדי להשיב לפנייה ולדון במחקר. הפרטים אינם נמכרים, אינם מועברים לאנשים אחרים ואינם משמשים לדיוור." },
+      { h: "איך הם נשלחים", p: "הטופס שולח מכתב לתיבת הדואר שלי דרך שירות הדואר Resend. האתר מתארח ב-Vercel. שירותים אלה מעבדים את הפרטים רק כדי שהאתר יפעל והמכתב יגיע." },
+      { h: "כמה זמן הם נשמרים", p: "ההתכתבות נשמרת בתיבת הדואר שלי כל עוד היא נחוצה לעבודה על הפנייה. כתבו לי ואמחק אותה." },
+      { h: "עוגיות וניתוח נתונים", p: "האתר אינו משתמש בעוגיות, במוני כניסות או בשירותי פרסום." },
+      { h: "הזכויות שלכם", p: `אפשר לשאול אילו פרטים שלכם שמורים אצלי, ולבקש לתקן או למחוק אותם. מספיק לכתוב אל ${EMAIL}.` },
+    ],
+    updated: "עודכן: דצמבר 2026",
+  },
+};
+const c = text[lang];
+---
+<Base lang={lang} title={t.privacy_title} description={c.lead} page="privacy/">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{t.privacy_title}</h1>
+      <p>{c.lead}</p>
+    </header>
+    <div class="page-body prose privacy">
+      {c.s.map((x) => (<><h2>{x.h}</h2><p>{x.p}</p></>))}
+      <p class="note">{c.updated}</p>
+    </div>
+  </div>
+</Base>
